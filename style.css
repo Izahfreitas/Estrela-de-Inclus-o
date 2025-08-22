@@ -1,0 +1,128 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+
+    /* Cabeçalho */
+    header {
+      position:relative;
+      z-index:3;
+    }
+
+    header h1 {
+      background:#000;
+      color:#fff;
+      text-align:center;
+      padding:20px 0;
+      border-bottom:2px solid #fff;
+    }
+
+    /* Fundo com imagem */
+    .image-container{
+      position:relative;
+      min-height:100vh;
+    }
+    .flex-img{
+      position:fixed;
+      inset:0;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      z-index:1;
+    }
+
+    /* Conteúdo sobre imagem */
+    .overlay{
+      position:relative;
+      z-index:2;
+      width:100%;
+      padding:40px 2vw 90px;
+      background:rgba(0,0,0,.45);
+      color:#fff;
+    }
+
+    /* Introdução */
+    .intro-section{
+      max-width:1100px;
+      margin:0 auto 48px;
+      text-align:center;
+    }
+    .intro-text1{ font-size:50px; font-weight:700; margin-bottom:20px; }
+    .intro-text{ font-size:22px; line-height:1.6; }
+
+    /* Títulos dos tópicos */
+    .intro-text2{
+      font-size:34px;
+      font-weight:700;
+      margin:36px 0 18px 20px; /* alinhado à esquerda */
+      text-align:left;
+      max-width:60%;
+    }
+
+    /* Bloco texto + imagem */
+    .text-with-image-right{
+      display:flex;
+      align-items:center;
+      gap:1.25rem;
+      margin:0 0 26px 20px;  /* alinhado à esquerda */
+      padding:0 20px 0 0;
+      justify-content:flex-start;
+      max-width:60%; /* largura máxima de 60% da tela */
+    }
+
+    .intro-text-topicos{
+      flex:1;
+      font-size:20px;
+      line-height:1.65rem;
+      background:#636262;
+      color:#fff;
+      padding:16px;
+      border-radius:8px;
+      text-align:left;
+    }
+
+    .side-image-right{
+      width:auto;
+      height:210px;
+      aspect-ratio:3/4;
+      object-fit:cover;
+      border-radius:8px;
+      flex-shrink:0;
+    }
+
+    /* Selo */
+    .bottom-right-img{
+      position:fixed; bottom:15px; right:15px;
+      width:180px; height:auto;
+      box-shadow:0 4px 8px rgba(0,0,0,.4);
+      border:2px solid #ddd; border-radius:6px;
+      background:#000; z-index:1000;
+    }
+    
+    footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  font-size: 16px;
+  border-top: 2px solid #fff;
+  position: relative;
+  z-index: 2;
+}
+
+
+    /* Responsivo */
+    @media (max-width:900px){
+      .intro-text1{ font-size:38px; }
+      .intro-text{ font-size:18px; }
+      .intro-text2{ font-size:26px; max-width:90%; margin-left:12px; }
+      .text-with-image-right{ flex-direction:column; align-items:flex-start; max-width:90%; margin-left:12px; }
+      .side-image-right{ height:170px; }
+    }
+
+    @media (max-width:600px){
+      .intro-text2{ max-width:100%; margin-left:12px; }
+      .text-with-image-right{ max-width:100%; margin-left:12px; }
+    }
+
+    @media (max-width:500px){
+      .bottom-right-img{ width:130px; bottom:10px; right:10px; }
+    }
